@@ -1,5 +1,5 @@
 import "./App.css";
-import MyInput from "./component/MyInput.jsx";
+import MyInput from "./component/MyFormRegister.jsx";
 
 function App() {
   return <MyInput />;
